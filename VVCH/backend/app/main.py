@@ -11,7 +11,7 @@ from app.routes import festival_waste
 from app.routes import prediction
 from app.routes import waste
 
-print("Gemini Key Loaded:", os.getenv("GEMINI_API_KEY"))
+print("OpenAI key loaded:", os.getenv("OPENAI_API_KEY"))
 
 app = FastAPI()
 from fastapi.middleware.cors import CORSMiddleware
